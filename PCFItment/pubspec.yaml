@@ -1,0 +1,61 @@
+name: pcfitment
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.2.2+25
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.2.1
+  firebase_core: ^4.3.0
+  firebase_messaging: ^16.1.0
+  flutter_local_notifications: ^19.3.0
+  shared_preferences: ^2.0.13
+  intl: any
+  provider: ^6.1.1
+  http: ^1.0.0
+  get: ^4.1.4
+  dio: ^5.8.0+1
+  sqflite: ^2.0.0
+  path: ^1.8.0
+  package_info_plus: ^9.0.0
+  path_provider: ^2.0.14
+  app_settings: ^7.0.0
+  device_info_plus: ^12.3.0
+  connectivity_plus: ^6.1.4
+  webview_flutter: ^4.4.2
+  syncfusion_flutter_pdfviewer: ^32.1.22
+  vimeo_player_flutter: ^0.1.0
+  youtube_player_flutter: ^9.1.1
+  permission_handler: ^12.0.0+1
+  file_picker: ^10.2.0
+  url_launcher: ^6.2.2
+  shimmer: ^3.0.0
+  internet_connection_checker: ^3.0.1
+  firebase_crashlytics: ^5.0.6
+  flutter_native_splash: ^2.4.0
+  upgrader: ^12.3.0
+  unique_identifier: ^0.4.0
+  flutter_email_sender: ^8.0.0
+  mailer: ^6.1.2
+  flutter_easyloading: ^3.0.5
+  marquee: ^2.3.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icon/

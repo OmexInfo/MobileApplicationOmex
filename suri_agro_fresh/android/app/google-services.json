@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "656637749993",
+    "project_id": "suri-agro-fresh",
+    "storage_bucket": "suri-agro-fresh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:656637749993:android:5b57c2d66f68881cee1e78",
+        "android_client_info": {
+          "package_name": "com.omex.suri_agro_fresh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYal1TModeJx3vG6WLtYk6B5u-B0ZgVm4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

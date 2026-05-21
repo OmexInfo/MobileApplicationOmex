@@ -1,0 +1,136 @@
+name: fleet_management
+
+description: "Streamline your crane operations with the Crane Management System (CMS) app.
+Designed specifically for crane operators, site managers, and logistics teams, CMS helps digitize your crane activity, improve work accuracy, and reduce paperwork.
+📲 Key Features:
+📝 Task Assignments: Assign and manage crane tasks with details and priority.
+🚧 Crane Logs: Maintain daily usage logs for each crane.
+📍 Location Tracking: Track crane activities across work sites (with permission).
+🧾 Work Reports: Generate and export job reports in just a few taps.
+🛠️ Maintenance Alerts: Get notified for upcoming maintenance or inspections.
+👥 User Roles: Separate access for Admins, Operators, and Supervisors.
+📊 Analytics Dashboard: View crane usage, task completion, and overall performance.
+Whether you manage a single crane or a full fleet, CMS ensures smoother operations, better planning, and accurate record keeping — all from your mobile device.
+🔐 Secure and Reliable
+We prioritize your data privacy. All information is securely stored and never shared without your consent.
+🌐 Perfect For:
+Construction companies
+Logistics and material handling teams
+Heavy equipment rental businesses
+Download Crane Management System today and take control of your crane operations like never before.
+"
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.1+3
+
+environment:
+  sdk: '>=3.2.6 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_launcher_icons: ^0.14.4
+  cached_network_image: ^3.4.1
+  get: ^4.7.3
+  logger: ^2.6.2
+  shared_preferences: ^2.5.4
+  http: ^1.6.0
+  dio: ^5.9.2
+  provider: ^6.1.5+1
+  connectivity_plus: ^5.0.2   #
+  intl: ^0.20.2
+  firebase_core: ^4.4.0
+  firebase_messaging: ^16.1.1
+  flutter_local_notifications: ^18.0.1   #
+  firebase_crashlytics: ^5.0.7
+  app_settings: ^7.0.0
+  device_info_plus: ^12.3.0
+  image_picker: ^1.2.1
+  permission_handler: ^12.0.1
+  flutter_downloader: ^1.12.0
+  path_provider: ^2.1.5
+  syncfusion_flutter_pdfviewer: ^32.2.7
+  syncfusion_flutter_charts: ^32.2.7
+  pie_chart: ^5.4.0
+  flutter_typeahead: ^4.8.0
+  shimmer: ^3.0.0
+  local_auth: ^3.0.1
+  carousel_slider: ^5.1.2
+  in_app_update: ^4.2.5
+  package_info_plus: ^9.0.0
+  flutter_svg: ^2.2.3
+  fl_chart: ^1.1.1
+  multi_dropdown: ^3.1.1
+  multi_select_flutter: ^4.1.3
+  #  unique_identifier: ^0.3.0
+  lottie: ^3.3.2
+  flutter_native_splash: ^2.4.7
+  file_picker: ^10.3.10
+  url_launcher: ^6.3.2
+  badges: ^3.1.2
+  geolocator: ^14.0.2
+  android_id: ^0.5.1
+  flutter_pdfview: ^1.4.4
+  video_player: ^2.11.0
+  google_fonts: ^6.2.1
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/logo_360.png"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^2.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
+    - assets/icon/
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/assets-and-images/#resolution-aware
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/assets-and-images/#from-packages
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/custom-fonts/#from-packages

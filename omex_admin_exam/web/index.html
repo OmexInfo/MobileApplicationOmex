@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <base href="$FLUTTER_BASE_HREF">
+
+    <meta charset="UTF-8">
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+    <meta name="description" content="A new Flutter project.">
+
+    <!-- iOS meta tags & icons -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="omex_admin_exam">
+    <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png"/>
+
+    <title>omex_admin_exam</title>
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+<!-- ✅ Register the service worker before Flutter initializes -->
+<script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('firebase-messaging-sw.js')
+        .then(function(registration) {
+          console.log('Service Worker registered:', registration);
+        }).catch(function(err) {
+          console.error('Service Worker registration failed:', err);
+        });
+    }
+</script>
+<!--
+
+&lt;!&ndash; ✅ Load Firebase SDKs for messaging support &ndash;&gt;
+<script src="https://www.gstatic.com/firebasejs/11.8.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.8.1/firebase-analytics-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.8.1/firebase-messaging-compat.js"></script>
+
+&lt;!&ndash; ✅ Initialize Firebase &ndash;&gt;
+<script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyDU4l41gonM4h9glx6IN128W0543fS5oRY",
+      authDomain: "omex-exam-admin.firebaseapp.com",
+      databaseURL: "https://omex-exam-admin-default-rtdb.firebaseio.com",
+      projectId: "omex-exam-admin",
+      storageBucket: "omex-exam-admin.firebasestorage.app",
+      messagingSenderId: "991325931413",
+      appId: "1:991325931413:web:763fce53458aa5c264189c",
+      measurementId: "G-1ZSHDDZW0F"
+    };
+
+    firebase.initializeApp(firebaseConfig);
+    firebase.analytics();
+</script>
+-->
+
+<!-- ✅ Flutter bootstrap -->
+<script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

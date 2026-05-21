@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "828966918626",
+    "project_id": "divine-savior-mr-app",
+    "storage_bucket": "divine-savior-mr-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828966918626:android:1c22f761b5158cf80441bb",
+        "android_client_info": {
+          "package_name": "com.divine.savior.mrapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_E3iosO4jKjACjc1U1rR1sX6XRH-STe0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,43 @@
+# Miscellaneous
+.DS_Store
+.idea/
+.vscode/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-preload-cache/
+.pub-cache/
+.pub/
+build/
+coverage/
+generated_plugin_registrant.dart
+
+# Android related
+android/.gradle/
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+android/*.apk
+android/*.ap_
+android/*.dex
+android/*.class
+android/*.jks
+android/proguard/
+android/key.properties
+android/.cxx/
+
+# iOS/Xcode related
+ios/.symlinks/
+ios/Pods/
+ios/.sconsign.dblite
+ios/.tags*
+ios/.vagrant/
+ios/DerivedData/
+ios/*.mode1v3
+ios/*.mode2v3
+ios/*.moved-aside
+ios/*.pbxuser
+ios/*.perspectivev3
+ios/*sync/

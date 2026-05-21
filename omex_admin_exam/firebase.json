@@ -1,0 +1,104 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "omex-exam-admin",
+          "appId": "1:991325931413:android:6a36c2917c66ade564189c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "omex-exam-admin",
+          "appId": "1:991325931413:ios:ddca676ac6748aa064189c",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "omex-exam-admin",
+          "configurations": {
+            "android": "1:991325931413:android:6a36c2917c66ade564189c",
+            "ios": "1:991325931413:ios:ddca676ac6748aa064189c",
+            "macos": "1:991325931413:ios:ddca676ac6748aa064189c",
+            "web": "1:991325931413:web:d4f0c776239732e264189c",
+            "windows": "1:991325931413:web:c2d48ccbaaa20e1264189c"
+          }
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "omex-exam-admin",
+          "appId": "1:991325931413:ios:ddca676ac6748aa064189c",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      }
+    }
+  },
+  "hosting": [
+    {
+      "site": "omex-exam-admin",
+      "public": "build/web_admin",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ]
+    },
+    {
+      "site": "omex-exam-interview",
+      "public": "build/web_interviewer",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ],
+  "emulators": {
+    "functions": {
+      "port": 5001
+    },
+    "firestore": {
+      "port": 8080
+    },
+    "hosting": {
+      "port": 5500
+    },
+    "ui": {
+      "enabled": true
+    },
+    "singleProjectMode": true
+  }
+}

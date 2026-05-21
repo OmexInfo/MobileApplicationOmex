@@ -1,0 +1,30 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "divine-savior-mr-app",
+          "appId": "1:828966918626:android:1c22f761b5158cf80441bb",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "divine-savior-mr-app",
+          "appId": "1:828966918626:ios:c16e07b4c34fcea60441bb",
+          "uploadDebugSymbols": true,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "divine-savior-mr-app",
+          "configurations": {
+            "android": "1:828966918626:android:1c22f761b5158cf80441bb",
+            "ios": "1:828966918626:ios:c16e07b4c34fcea60441bb"
+          }
+        }
+      }
+    }
+  }
+}

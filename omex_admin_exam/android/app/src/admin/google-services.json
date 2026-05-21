@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "991325931413",
+    "project_id": "omex-exam-admin",
+    "storage_bucket": "omex-exam-admin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:991325931413:android:6a36c2917c66ade564189c",
+        "android_client_info": {
+          "package_name": "com.example.omex_admin_exam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9o2-i16JrnuhUudcdT40b9tK2C5VV2fs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

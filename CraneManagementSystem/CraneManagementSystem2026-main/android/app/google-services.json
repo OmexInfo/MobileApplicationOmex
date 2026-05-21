@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "47291387114",
+    "project_id": "fleetmanagement-4d0f8",
+    "storage_bucket": "fleetmanagement-4d0f8.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:47291387114:android:7e557a281bd55d93a31b93",
+        "android_client_info": {
+          "package_name": "com.seabird.fleet_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2epfGtj6ThfXMbCPtfS79jUSPp0KJeJU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

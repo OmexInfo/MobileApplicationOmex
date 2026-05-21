@@ -1,0 +1,20 @@
+{
+  "projects": {
+    "default": "omex-exam-admin",
+    "staging": "omex-exam-admin",
+    "y": "omex-exam-admin"
+  },
+  "targets": {
+    "omex-exam-admin": {
+      "hosting": {
+        "interviewer": [
+          "omex-exam-interview"
+        ],
+        "admin": [
+          "omex-exam-admin"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
